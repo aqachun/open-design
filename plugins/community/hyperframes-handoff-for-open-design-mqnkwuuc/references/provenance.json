@@ -1,0 +1,19 @@
+{
+  "candidateId": "8027eda6-46c2-402d-b93e-c1afdff2d21d",
+  "projectId": "698e690b-9d4f-4c2a-b810-a9882241b253",
+  "runId": "35042f86-18cc-4e82-b7d3-f6f7632731f9",
+  "conversationId": "a04248b1-973c-4dcc-a444-89da4b944398",
+  "provenance": {
+    "summary": "Detected from mqnknojc-open-design-hyperframes.md after a successful run.",
+    "detectedAt": 1782033764549
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqnknojc-open-design-hyperframes.md",
+      "label": "mqnknojc-open-design-hyperframes.md",
+      "size": 18504,
+      "copied": true
+    }
+  ]
+}
